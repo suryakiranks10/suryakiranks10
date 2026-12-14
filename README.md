@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend Developer · Python</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>45 contributions · 19 active days</p></td>
 </tr>
