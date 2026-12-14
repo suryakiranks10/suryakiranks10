@@ -1,107 +1,111 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hi%2C%20I'm%20Suryakiran&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · suryakiranks10</sub></p>
+<h1>Suryakiran</h1>
+<h2>Python Backend Developer </h2>
+<p>Python Backend Developer | Django REST Framework | Learning React | Open to work</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/suryakiranks10">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/169129259?u=4a99d2fb81b44ceebd78eacfd16e1a238a17bf78&amp;v=4" width="180" alt="Suryakiran GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>45 contributions · 19 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Python Backend Developer | Django REST Framework | Learning React | Open to work</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>45</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+Full+Stack+Developer+in+Training;Django+%26+REST+API+Developer;Building+a+Learning+Management+System;Frontend+with+React+coming+next" alt="Typing SVG" />
-  </a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=suryakiranks10"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=suryakiranks10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169129259%3Fu%3D4a99d2fb81b44ceebd78eacfd16e1a238a17bf78%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=suryakiranks10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169129259%3Fu%3D4a99d2fb81b44ceebd78eacfd16e1a238a17bf78%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Suryakiran GitHub proof metrics" />
+</picture></a>
 </p>
 
-<br>
+<h2>Selected work</h2>
 
-## 💫 About Me
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=suryakiranks10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169129259%3Fu%3D4a99d2fb81b44ceebd78eacfd16e1a238a17bf78%26v%3D4&repos=suryakiranks10%2Fsuryakiranks10%2Csuryakiranks10%2Flearning_management_system%2Csuryakiranks10%2Fexam_pilot%2Csuryakiranks10%2Fturf_hub&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=suryakiranks10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169129259%3Fu%3D4a99d2fb81b44ceebd78eacfd16e1a238a17bf78%26v%3D4&repos=suryakiranks10%2Fsuryakiranks10%2Csuryakiranks10%2Flearning_management_system%2Csuryakiranks10%2Fexam_pilot%2Csuryakiranks10%2Fturf_hub&v=recruiter-projects-1&mode=dark" width="100%" alt="Suryakiran selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/suryakiranks10/suryakiranks10">suryakiranks10</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/suryakiranks10/suryakiranks10">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Suryakiran"
-        self.location = "Bangalore, India"
-        self.education = "BCA"
-        self.role = "Aspiring Full Stack Developer"
-        self.backend = ["Python", "Django", "Django REST Framework"]
-        self.frontend = ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"]
-        self.tools = ["Git", "GitHub", "REST APIs", "Vercel"]
-        self.currently_building = "Learning Management System (Django REST)"
-        self.currently_learning = "Frontend development with React"
-        self.open_to = "Frontend / Web Development roles"
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/suryakiranks10/learning_management_system">learning_management_system</a></h3><p>A Django REST Framework-based Learning Management System backend for managing courses, enrollments, lessons, modules, reviews and tasks.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/suryakiranks10/exam_pilot">exam_pilot</a></h3><p>An examination management backend built with Django REST Framework, featuring role-based authentication, assessment management, student submissions, a</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/suryakiranks10/turf_hub">turf_hub</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-    def about(self):
-        return "Turning ideas into clean, working full stack products."
-
-
-me = Developer()
-print(me.about())
-```
-
-<br>
-
-## ⭐ Featured Project
-
-**[Learning Management System](https://github.com/suryakiranks10/learning_management_system)**: role-based accounts (trainer / student), token authentication, course → module → lesson structure and enrollments, built with Django REST Framework.
-
-<br>
-
-## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/suryakiran-ks)
-<br>
-
-## 💻 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DjangoREST](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-<br>
-
-## 📊 GitHub Stats
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=suryakiranks10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=suryakiranks10&theme=tokyonight&hide_border=true&layout=compact" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=suryakiranks10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169129259%3Fu%3D4a99d2fb81b44ceebd78eacfd16e1a238a17bf78%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=suryakiranks10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169129259%3Fu%3D4a99d2fb81b44ceebd78eacfd16e1a238a17bf78%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Suryakiran technology stack" />
+</picture>
 </p>
+
+<table width="100%">
+<tr>
+<td width="100%" align="center"><strong>Python</strong><br /><sub>100% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=suryakiranks10&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=suryakiranks10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169129259%3Fu%3D4a99d2fb81b44ceebd78eacfd16e1a238a17bf78%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=suryakiranks10&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F169129259%3Fu%3D4a99d2fb81b44ceebd78eacfd16e1a238a17bf78%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Suryakiran contribution activity" />
+</picture>
 </p>
 
-<br>
+<hr />
 
-## 🏆 GitHub Trophies
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/suryakiranks10">GitHub</a></td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=suryakiranks10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-</p>
-
-<br>
-
-## ✍️ Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
-
-<br>
-
-## 🔝 Top Contributed Repo
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=suryakiranks10&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=suryakiranks10&label=Profile%20views&color=36BCF7&style=flat" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
+<p align="center"><sub>Suryakiran · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=suryakiranks10">GitSkins</a></sub></p>
